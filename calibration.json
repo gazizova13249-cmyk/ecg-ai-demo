@@ -1,0 +1,49 @@
+{
+  "method": "per-class temperature scaling and F1 thresholds",
+  "fit_split": "validation",
+  "classes": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "per_class": {
+    "NORM": {
+      "temperature": 1.4853003032061787,
+      "threshold": 0.45242640376091003,
+      "validation_f1": 0.8144482929242949,
+      "validation_roc_auc": 0.902530760810793,
+      "validation_count": 2146
+    },
+    "MI": {
+      "temperature": 1.5370776979154512,
+      "threshold": 0.4940076768398285,
+      "validation_f1": 0.63125,
+      "validation_roc_auc": 0.8429777224297772,
+      "validation_count": 2146
+    },
+    "STTC": {
+      "temperature": 1.3762746142472022,
+      "threshold": 0.559322714805603,
+      "validation_f1": 0.6925064599483204,
+      "validation_roc_auc": 0.8892572199123496,
+      "validation_count": 2146
+    },
+    "CD": {
+      "temperature": 1.3119351688705343,
+      "threshold": 0.6423250436782837,
+      "validation_f1": 0.6715025906735751,
+      "validation_roc_auc": 0.8602646697134886,
+      "validation_count": 2146
+    },
+    "HYP": {
+      "temperature": 1.0647996609545247,
+      "threshold": 0.557384192943573,
+      "validation_f1": 0.5157699443413729,
+      "validation_roc_auc": 0.840893376567641,
+      "validation_count": 2146
+    }
+  },
+  "warning": "Calibration is dataset-dependent."
+}
